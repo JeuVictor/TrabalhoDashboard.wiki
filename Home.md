@@ -1,0 +1,1 @@
+Projeto desenvolvido para apresentar um dashboard em uma apresentação acadêmica. Pode ser consultado o resultado em https://trabalhodashboard.herokuapp.com/P%C3%A1gina-Inicial.html 
